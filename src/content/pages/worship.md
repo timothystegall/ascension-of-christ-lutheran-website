@@ -33,7 +33,7 @@ changefreq: monthly
   </div>
 
   <div class="border border-accent-blue p-5 text-center mb-[40px]">
-    <span class="text-accent-blue uppercase font-bold">Midweek Advent & Lent</span>
+    <span class="text-accent-blue uppercase font-bold">2026 Advent Midweek Services</span>
     <p class="my-[10px]"><strong>Wednesdays:</strong> Matins at 12:00 PM | Vespers at 7:00 PM</p>
   </div>
 
