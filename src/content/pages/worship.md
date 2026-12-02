@@ -23,12 +23,6 @@ changefreq: monthly
     <span class="text-[2.8rem] text-light font-bold block border-t border-b border-border-dim py-[10px] max-w-[300px] mx-auto my-[15px]">10:15 AM</span>
     
     <a href="/assets/documents/bulletin/2026.AllSaintsDay.pdf" class="underline">View This Sunday's Bulletin</a>
-
-    <div class="border-t border-border-dim max-w-[500px] mx-auto mt-[30px] pt-[25px]">
-      <p class="text-[1.1rem] m-0">Midweek Advent Service</p>
-      <span class="text-accent-blue uppercase text-[0.9rem] tracking-[2px] block mt-[10px]">Wednesdays in Advent</span>
-      <span class="text-[2.8rem] text-light font-bold block border-t border-b border-border-dim py-[10px] max-w-[300px] mx-auto my-[15px]">7:00 PM</span>
-    </div>
     
     <p class="text-[1rem] mt-5">
       <i>Bible Class - 9:00 AM</i>
@@ -36,6 +30,11 @@ changefreq: monthly
     <p class="text-[0.75rem] mt-2">
       <i>Private Confession & Absolution<br />with Pastor offered by appointment.</i>
     </p>
+  </div>
+
+  <div class="border border-accent-blue p-5 text-center mb-[40px]">
+    <span class="text-accent-blue uppercase font-bold">Midweek Advent & Lent</span>
+    <p class="my-[10px]"><strong>Wednesdays:</strong> Matins at 12:00 PM | Vespers at 7:00 PM</p>
   </div>
 
   <div class="relative mb-[40px] overflow-hidden border border-border-dim">
@@ -119,11 +118,6 @@ changefreq: monthly
         <p><strong class="text-accent">The Benediction:</strong> The Aaronic Blessing. The Pastor places God's name upon the people as they go back into the world, forgiven of their sins through the Word & Sacraments, and ready to serve their neighbor in thanskgiving.</p>
         </div>
     </div>
-  </div>
-
-  <div class="border border-accent-blue p-5 text-center mb-[40px]">
-    <span class="text-accent-blue uppercase font-bold">Midweek Advent & Lent</span>
-    <p class="my-[10px]"><strong>Wednesdays:</strong> Matins at 12:00 PM | Vespers at 7:00 PM</p>
   </div>
 
   <div class="border-l-[3px] border-accent bg-[rgba(255,255,255,0.02)] py-[25px] px-[40px] mb-[40px]">
