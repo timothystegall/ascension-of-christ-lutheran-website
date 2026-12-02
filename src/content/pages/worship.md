@@ -38,6 +38,12 @@ changefreq: monthly
   </div>
 
   <div class="border-l-[3px] border-accent bg-[rgba(255,255,255,0.02)] py-[25px] px-[40px] mb-[40px]">
+    <h2 class="text-light uppercase text-[1.2rem] tracking-[2px] mt-0">Advent Devotions at Home</h2>
+    <p class="mt-[0.25rem]">Pray the evening office of Compline at home this Advent, individually or as a family, with daily Scripture readings and prayers for each night of the week.</p>
+    <a href="/assets/documents/2026_Advent_Compline_for_Families.pdf" download class="inline-block mt-[10px] px-[24px] py-[10px] border border-accent text-accent uppercase tracking-[2px] text-[0.85rem] hover:bg-accent hover:text-dark-bg transition-colors duration-300 hover:no-underline">Download 2026 Advent Devotion</a>
+  </div>
+
+  <div class="border-l-[3px] border-accent bg-[rgba(255,255,255,0.02)] py-[25px] px-[40px] mb-[40px]">
     <h2 class="text-light uppercase text-[1.2rem] tracking-[2px] mt-0">Closed Communion</h2>
     <p class="mt-[0.25rem]">Due to our confession of the Eucharist being the true Body and Blood of Christ, and our desire to uphold the Biblical doctrine of altar fellowship, we practice the historic discipline of Closed Communion. <i>Visitors who desire to commune are kindly asked to speak with the Pastor before the service.</i></p>
   </div>
@@ -110,12 +116,6 @@ changefreq: monthly
         <p><strong class="text-accent">The Benediction:</strong> The Aaronic Blessing. The Pastor places God's name upon the people as they go back into the world, forgiven of their sins through the Word & Sacraments, and ready to serve their neighbor in thanskgiving.</p>
         </div>
     </div>
-  </div>
-
-  <div class="border-l-[3px] border-accent bg-[rgba(255,255,255,0.02)] py-[25px] px-[40px] mb-[40px]">
-    <h2 class="text-light uppercase text-[1.2rem] tracking-[2px] mt-0">Advent Devotions at Home</h2>
-    <p class="mt-[0.25rem]">Pray the evening office of Compline at home this Advent, individually or as a family, with daily Scripture readings and prayers for each night of the week.</p>
-    <a href="/assets/documents/2026_Advent_Compline_for_Families.pdf" download class="inline-block mt-[10px] px-[24px] py-[10px] border border-accent text-accent uppercase tracking-[2px] text-[0.85rem] hover:bg-accent hover:text-dark-bg transition-colors duration-300 hover:no-underline">Download 2026 Advent Devotion</a>
   </div>
 
 </div>
