@@ -120,4 +120,10 @@ changefreq: monthly
     <p class="my-[10px]"><strong>Wednesdays:</strong> Matins at 12:00 PM | Vespers at 7:00 PM</p>
   </div>
 
+  <div class="border-l-[3px] border-accent bg-[rgba(255,255,255,0.02)] py-[25px] px-[40px] mb-[40px]">
+    <h2 class="text-light uppercase text-[1.2rem] tracking-[2px] mt-0">Advent Devotions at Home</h2>
+    <p class="mt-[0.25rem]">Pray the evening office of Compline at home this Advent, individually or as a family, with daily Scripture readings and prayers for each night of the week.</p>
+    <a href="/assets/documents/2026_Advent_Compline_for_Families.pdf" download class="inline-block mt-[10px] px-[24px] py-[10px] border border-accent text-accent uppercase tracking-[2px] text-[0.85rem] hover:bg-accent hover:text-dark-bg transition-colors duration-300 hover:no-underline">Download 2026 Advent Devotion</a>
+  </div>
+
 </div>

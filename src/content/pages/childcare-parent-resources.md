@@ -20,11 +20,11 @@ description: Parent resources for Ascension of Christ Child Care & Preschool —
       <span class="text-accent opacity-60 group-hover:opacity-100 text-[1.1rem] flex-shrink-0">&#8595;</span>
       <span class="text-link group-hover:text-accent transition-colors duration-300">Parent Handbook</span>
     </a>
-    <a href="/assets/documents/childcare/Tuition_Rates_2026.pdf" download class="flex items-center gap-[15px] border border-border-dim bg-[rgba(255,255,255,0.02)] px-[20px] py-[16px] hover:border-accent hover:bg-[rgba(197,160,89,0.05)] transition-colors duration-300 hover:no-underline group">
+    <a href="/assets/documents/childcare/Tuition_Rates_2027.pdf" download class="flex items-center gap-[15px] border border-border-dim bg-[rgba(255,255,255,0.02)] px-[20px] py-[16px] hover:border-accent hover:bg-[rgba(197,160,89,0.05)] transition-colors duration-300 hover:no-underline group">
       <span class="text-accent opacity-60 group-hover:opacity-100 text-[1.1rem] flex-shrink-0">&#8595;</span>
       <span class="text-link group-hover:text-accent transition-colors duration-300">Current Tuition Rates</span>
     </a>
-    <a href="/assets/documents/childcare/Center_Closures_2026.pdf" download class="flex items-center gap-[15px] border border-border-dim bg-[rgba(255,255,255,0.02)] px-[20px] py-[16px] hover:border-accent hover:bg-[rgba(197,160,89,0.05)] transition-colors duration-300 hover:no-underline group">
+    <a href="/assets/documents/childcare/Center_Closures_2027.pdf" download class="flex items-center gap-[15px] border border-border-dim bg-[rgba(255,255,255,0.02)] px-[20px] py-[16px] hover:border-accent hover:bg-[rgba(197,160,89,0.05)] transition-colors duration-300 hover:no-underline group">
       <span class="text-accent opacity-60 group-hover:opacity-100 text-[1.1rem] flex-shrink-0">&#8595;</span>
       <span class="text-link group-hover:text-accent transition-colors duration-300">Center Closure Dates</span>
     </a>
