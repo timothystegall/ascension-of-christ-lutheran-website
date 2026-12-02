@@ -27,6 +27,10 @@ changefreq: monthly
     <p class="text-[1rem] mt-5">
       <i>Bible Class - 9:00 AM</i>
     </p>
+    <p class="text-[1rem] mt-5">
+      <strong>Midweek Advent Service</strong><br />
+      <span class="text-accent-blue uppercase text-[0.9rem] tracking-[2px]">Wednesdays</span> at 7:00 PM
+    </p>
     <p class="text-[0.75rem] mt-2">
       <i>Private Confession & Absolution<br />with Pastor offered by appointment.</i>
     </p>
