@@ -23,6 +23,12 @@ changefreq: monthly
     <span class="text-[2.8rem] text-light font-bold block border-t border-b border-border-dim py-[10px] max-w-[300px] mx-auto my-[15px]">10:15 AM</span>
     
     <a href="/assets/documents/bulletin/2026.AllSaintsDay.pdf" class="underline">View This Sunday's Bulletin</a>
+
+    <div class="border-t border-border-dim max-w-[500px] mx-auto mt-[30px] pt-[25px]">
+      <p class="text-[1.1rem] m-0">Midweek Advent Service</p>
+      <span class="text-accent-blue uppercase text-[0.9rem] tracking-[2px] block mt-[10px]">Wednesdays in Advent</span>
+      <span class="text-[2.8rem] text-light font-bold block border-t border-b border-border-dim py-[10px] max-w-[300px] mx-auto my-[15px]">7:00 PM</span>
+    </div>
     
     <p class="text-[1rem] mt-5">
       <i>Bible Class - 9:00 AM</i>
