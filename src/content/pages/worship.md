@@ -37,14 +37,6 @@ changefreq: monthly
     <p class="my-[10px]"><strong>Wednesdays:</strong> Matins at 12:00 PM | Vespers at 7:00 PM</p>
   </div>
 
-  <div class="relative mb-[40px] overflow-hidden border border-border-dim">
-    <img src="/assets/images/eucharist.jpeg" alt="The Eucharist" class="w-full object-cover object-top block">
-    <div class="absolute inset-0 bg-gradient-to-t from-dark-bg via-[rgba(0,0,0,0.35)] to-transparent flex flex-col items-center justify-end pb-8 text-center px-4">
-      <span class="text-accent font-bold uppercase tracking-[3px] text-[1rem]">The Eucharist: The Body and Blood of Christ</span>
-      <span class="text-light/60 italic text-[0.9rem] mt-1">"Given and shed for you for the forgiveness of sins"</span>
-    </div>
-  </div>
-
   <div class="border-l-[3px] border-accent bg-[rgba(255,255,255,0.02)] py-[25px] px-[40px] mb-[40px]">
     <h2 class="text-light uppercase text-[1.2rem] tracking-[2px] mt-0">Closed Communion</h2>
     <p class="mt-[0.25rem]">Due to our confession of the Eucharist being the true Body and Blood of Christ, and our desire to uphold the Biblical doctrine of altar fellowship, we practice the historic discipline of Closed Communion. <i>Visitors who desire to commune are kindly asked to speak with the Pastor before the service.</i></p>
