@@ -16,7 +16,7 @@ description: Parent resources for Ascension of Christ Child Care & Preschool —
   <h2 class="text-accent-blue uppercase tracking-[3px] text-[1.3rem] mb-[20px]">Documents &amp; Forms</h2>
 
   <div class="flex flex-col gap-[10px] mb-[50px]">
-    <a href="/assets/documents/childcare/Parent_Handbook_Rev._Dec._2025.pdf" download class="flex items-center gap-[15px] border border-border-dim bg-[rgba(255,255,255,0.02)] px-[20px] py-[16px] hover:border-accent hover:bg-[rgba(197,160,89,0.05)] transition-colors duration-300 hover:no-underline group">
+    <a href="/assets/documents/childcare/Parent%20Handbook%20Rev.%20Dec.%202026.pdf" download class="flex items-center gap-[15px] border border-border-dim bg-[rgba(255,255,255,0.02)] px-[20px] py-[16px] hover:border-accent hover:bg-[rgba(197,160,89,0.05)] transition-colors duration-300 hover:no-underline group">
       <span class="text-accent opacity-60 group-hover:opacity-100 text-[1.1rem] flex-shrink-0">&#8595;</span>
       <span class="text-link group-hover:text-accent transition-colors duration-300">Parent Handbook</span>
     </a>
