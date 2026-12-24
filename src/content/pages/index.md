@@ -8,8 +8,8 @@ description: Confessional LCMS Lutheran church in Beverly Hills, MI. Serving Oak
 
 <div class="border border-accent bg-[rgba(197,160,89,0.05)] p-5 text-center w-[90%] md:w-[91%] md:max-w-[1620px] mx-auto mb-5">
   <span class="text-accent uppercase font-bold tracking-[3px]">Christmas Service Times</span>
-  <p class="mt-[10px] mb-0"><strong>Thursday 12/24</strong><br>7:30 PM Christmas Eve Service</p>
-  <p class="mt-[10px] mb-0"><strong>Friday 12/25</strong><br>10:15 AM Christmas Day Divine Service</p>
+  <p class="mt-[10px] mb-0 text-accent"><strong>Thursday 12/24</strong><br>7:30 PM Christmas Eve Service</p>
+  <p class="mt-[10px] mb-0 text-accent"><strong>Friday 12/25</strong><br>10:15 AM Christmas Day Divine Service</p>
 </div>
 
 <div class="flex flex-col md:flex-row justify-center items-center gap-5 w-full mx-auto">
